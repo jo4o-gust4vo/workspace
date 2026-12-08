@@ -936,6 +936,10 @@
       position: relative;
     }
 
+    .pipeline-art.agent-art {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 55%, #1d4ed8 100%);
+    }
+
     .pipeline-art::after {
       content: "";
       position: absolute;
@@ -1899,11 +1903,13 @@
 
           <div class="stack-group">
             <div class="stack-group-title">
-              <span>Automação &amp; Engenharia</span>
-              <span class="stack-count">03</span>
+              <span>Automação, IA &amp; Engenharia</span>
+              <span class="stack-count">05</span>
             </div>
             <div class="tech-list">
               <span class="tech-chip"><span class="tech-dot" style="background:#0066ff;"></span>Power Automate</span>
+              <span class="tech-chip"><span class="tech-dot" style="background:#4285f4;"></span>Google ADK</span>
+              <span class="tech-chip"><span class="tech-dot" style="background:#8e75b2;"></span>Gemini / LLMs</span>
               <span class="tech-chip"><span class="tech-dot" style="background:#036c70;"></span>SharePoint</span>
               <span class="tech-chip"><span class="tech-dot" style="background:#f05032;"></span>Git</span>
             </div>
@@ -1925,7 +1931,7 @@
             <button type="button" class="filter-btn active" data-filter="all">Todos</button>
             <button type="button" class="filter-btn" data-filter="powerbi">Power BI</button>
             <button type="button" class="filter-btn" data-filter="python">Python &amp; ETL</button>
-            <button type="button" class="filter-btn" data-filter="llm">LLMs / IA</button>
+            <button type="button" class="filter-btn" data-filter="llm">IA &amp; Agentes</button>
           </div>
         </div>
 
@@ -2059,6 +2065,79 @@
                     <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
                   </svg>
                   Ver Repositório
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 3: Agent Task Manager (Trello + Google ADK) -->
+          <article class="project-card" data-categories="python llm">
+            <div class="project-media">
+              <span class="project-status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                Concluído
+              </span>
+              <div class="pipeline-art agent-art" aria-label="Ilustração da arquitetura do Agent Task Manager com Google ADK, Gemini e API do Trello">
+                <div class="art-stages">
+                  <div class="art-stage">
+                    <span class="art-stage-step">01 • AGENT</span>
+                    <strong>Google ADK</strong>
+                    <span>Chat &amp; contexto temporal</span>
+                  </div>
+                  <div class="art-stage">
+                    <span class="art-stage-step">02 • REASONING</span>
+                    <strong>Gemini Flash</strong>
+                    <span>Orquestração de tools</span>
+                  </div>
+                  <div class="art-stage">
+                    <span class="art-stage-step">03 • ACTION</span>
+                    <strong>Trello API</strong>
+                    <span>Gestão de cards Kanban</span>
+                  </div>
+                </div>
+                <div class="art-sentiment-bar">
+                  <span style="color:#60a5fa;">KANBAN FLOW</span>
+                  <div class="sentiment-meter" aria-hidden="true">
+                    <div style="width: 34%; background: #60a5fa;"></div>
+                    <div style="width: 33%; background: #fbbf24;"></div>
+                    <div style="width: 33%; background: #34d399;"></div>
+                  </div>
+                  <span style="color:#cbd5e1;">TO DO → DONE</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3>Agent Task Manager</h3>
+              <p>
+                Agente conversacional inteligente construído com <strong>Google ADK</strong> e <strong>Gemini</strong>, integrado à API do Trello para planejar tarefas diárias, criar cards com prazos, filtrar atividades e movimentar itens no Kanban por linguagem natural.
+              </p>
+
+              <div class="project-metrics">
+                <span class="metric-pill blue">Google ADK</span>
+                <span class="metric-pill blue">Function Calling</span>
+                <span class="metric-pill blue">Automação Kanban</span>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Google ADK</span>
+                <span class="tag">Gemini</span>
+                <span class="tag">Trello API</span>
+                <span class="tag">Automação</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/jo4o-gust4vo/workspace/tree/main/projects/agentTrello_project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                  Ver Projeto
                 </a>
               </div>
             </div>
