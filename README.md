@@ -33,12 +33,24 @@ Busco atuar na área de Dados, transformando informações em **conhecimento est
 
 ---
 
-## 📂 Projetos em Destaque (Power BI)
+## 📂 Projetos em Destaque
 
 | Status | Projeto e Link | Descrição Rápida | Tecnologias Utilizadas |
 | :---: | :--- | :--- | :--- |
-| 🟢 | **[IMDb Analyst](./projects/IMDb_Analyst)** | Análise de Filmes e Séries do IMDb | `Power BI` `SQL` `ETL` |
-| 🟢 | **[Scrape-Senti](https://github.com/dadosliquidos/scrape-senti)** | Webscraping e análise de sentimentos | `Python` `SQL` `ETL` `LLMs` `llama` |
+| 🟢 | **[IMDb Analyst](./projects/IMDb_Analyst)** | Pipeline de ETL, modelagem dimensional e dashboard de cinema | `Power BI` `Python` `Pandas` `SQL` `ETL` |
+| 🟢 | **[Scrape-Senti](https://github.com/dadosliquidos/scrape-senti)** | Webscraping automatizado e análise de sentimentos com IA | `Python` `SQL` `ETL` `LLMs` `llama` |
+| 🟢 | **[Agent Task Manager](./projects/agentTrello_project)** | Agente conversacional de IA integrado ao Trello para gestão de tarefas | `Python` `Google ADK` `Gemini` `Trello API` |
+
+### 📌 Resumo dos Projetos
+
+- **🎬 [IMDb Analyst](./projects/IMDb_Analyst)**  
+  Pipeline ponta a ponta de Engenharia e Análise de Dados utilizando os datasets públicos oficiais do IMDb (`.tsv`). Envolve extração, limpeza e modelagem dimensional (esquema estrela com tabelas fato e dimensão) via **Python e Pandas**, culminando em um dashboard interativo no **Power BI** com indicadores consolidados (**66 mil** filmes mapeados, nota média **61/100** e **71 mil** votos analisados).
+
+- **🧠 [Scrape-Senti](https://github.com/dadosliquidos/scrape-senti)**  
+  Solução automatizada de coleta de dados na web (*webscraping*) e processamento textual. Combina rotinas de **ETL em Python**, armazenamento estruturado em **SQL** e inferência com modelos de linguagem (**LLMs / Llama**) para classificar sentimentos e extrair tendências a partir de grandes volumes de texto.
+
+- **🤖 [Agent Task Manager](./projects/agentTrello_project)**  
+  Assistente inteligente de produtividade desenvolvido com o **Google Agent Development Kit (ADK)** e o modelo **Gemini**, conectado à **API do Trello** (`py-trello`). Permite planejar atividades diárias em linguagem natural com contexto temporal automático, criando cards com prazos, listando tarefas por etapa e movimentando itens entre as listas do fluxo Kanban (*A Fazer*, *Em Andamento* e *Concluído*).
 
 
 
